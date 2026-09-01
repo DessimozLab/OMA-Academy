@@ -16,6 +16,8 @@ RUN curl -L -O "https://github.com/conda-forge/miniforge/releases/latest/downloa
  && rm Miniforge3-Linux-x86_64.sh
 
 ENV PATH="/opt/conda/bin:$PATH"
+# add workdir definitions
+ENV WORKDIR_MODULE4=/workspaces/OMA-Academy-data/Module4_FastOMA/working_dir
 
 # create conda env
 RUN mamba create -n omacademy -c conda-forge python=3.9 -y
