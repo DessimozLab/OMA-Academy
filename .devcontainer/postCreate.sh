@@ -3,9 +3,9 @@ set -e
 
 # download dbs
 if [ ! -f /workspaces/OMA-Academy-data/Module4_FastOMA/working_dir/in_folder/omamerdb.h5 ]; then
-  curl -L -O https://omabrowser.org/All.May2026/Saccharomyceta.h5
-  cp Saccharomyceta.h5 /workspaces/OMA-Academy-data/Module4_FastOMA/working_dir/in_folder/omamerdb.h5
-  mv Saccharomyceta.h5 /workspaces/OMA-Academy-data/Module2_OMAmer/working_dir/omamer_databases/
+  curl -L -O https://omabrowser.org/All.May2026/saccharomyceta.h5
+  cp saccharomyceta.h5 /workspaces/OMA-Academy-data/Module4_FastOMA/working_dir/in_folder/omamerdb.h5
+  mv saccharomyceta.h5 /workspaces/OMA-Academy-data/Module2_OMAmer/working_dir/omamer_databases/
 fi
 # METAZOA DOWNLOAD LINK WAS NOT UPDATED YET TO FACILITATE CREATION OF NEW WORKSPACE
 # WHEN YOU ARE READY, CHANGE TO THIS ONE: https://zenodo.org/records/17826591/files/Metazoa.h5?download=1
