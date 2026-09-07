@@ -17,6 +17,9 @@ RUN curl -L -O "https://github.com/conda-forge/miniforge/releases/latest/downloa
 
 ENV PATH="/opt/conda/bin:$PATH"
 # add workdir definitions
+ENV MODULE2_WORKDIR=/workspaces/OMA-Academy-data/Module2_OMAmer/working_dir
+ENV MODULE2_EXPECTEDOUT=/workspaces/OMA-Academy-data/Module2_OMAmer/expected_output
+
 ENV MODULE4_WORKDIR=/workspaces/OMA-Academy-data/Module4_FastOMA/working_dir
 ENV MODULE4_EXPECTEDOUT=/workspaces/OMA-Academy-data/Module4_FastOMA/expected_output
 
