@@ -1,10 +1,10 @@
-!omamer-version: 2.1.0
+!omamer-version: 2.1.2
 !query-md5: 9d2f0f729ba503954904266c3d439f88
-!date-run: 2025-08-14T14:29:55.394704
+!date-run: 2026-09-08T07:43:20.217208
 !db-path: omamer_databases/Metazoa.h5
-!db-info-source: OMA / All.Jul2024
+!db-info-source: OMA / All.May2026
 !db-info-root_level: Metazoa
-!db-info-database_hash: 822d38627a6a1b501f9f40e485e25d24
+!db-info-database_hash: 9b5941ec6cf5efaa7a61a0c3fa773890
 qseqid	hogid	hoglevel	family_p	family_count	family_normcount	subfamily_score	subfamily_count	qseqlen	subfamily_medianseqlen	qseq_overlap
-MP1	HOG:E0746899.1d.6c.30d	Theria	854.6904089229441	133	0.9707647679615609	0.9298232169683162	53	143	143	1.0
-MP2	HOG:E0747387	Gnathostomata	999.8251790069372	122	1.0	0.9999949576172261	122	128	155	1.0
+MP1	HOG:F0790722.1e.16e.56c	Theria	847.2276169918932	133	0.9707625977162375	0.9298233026284747	53	143	142	1.0
+MP2	HOG:F0791212	Gnathostomata	987.9526378085435	122	1.0	0.9999950810944822	122	128	154	1.0
